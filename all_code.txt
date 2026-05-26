@@ -1,0 +1,168 @@
+﻿
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\.vscode\settings.json ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\.env ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\.gitignore ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\AGENTS.md ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\CLAUDE.md ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\eslint.config.mjs ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\package.json ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\postcss.config.mjs ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\README.md ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\tsconfig.json ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\prisma\schema.prisma ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\prisma\seed.ts ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\public\file.svg ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\public\globe.svg ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\public\vercel.svg ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\public\window.svg ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\middleware.ts ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\favicon.ico ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\global.css ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\layout.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\account\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\account\orders\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\account\settings\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\account\wishlist\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\api\auth\signup\route.ts ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\api\cart\route.ts ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\api\user\update\route.ts ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\auth\signin\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\auth\signup\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\cart\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\product\[id]\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\product-test\[id]\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\app\products\page.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\components\AddToCartButton.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\components\AuthProvider.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\components\CartContext.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\components\hero.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\components\navbar.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\components\ProductCard.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\components\ProductGrid.tsx ===
+
+
+
+=== PATH: C:\Users\HP\Desktop\faiza\website\ecom\ecom\src\lib\prisma.ts ===
+
